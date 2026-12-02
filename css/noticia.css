@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F5EBDD;
+    color: #3E2A26;
+}
+
+
+
+#capa-noticia {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F4E7D8;
+    padding: 40px;
+    gap: 30px;
+}
+
+
+.texto-capa {
+    width: 45%;
+}
+
+
+.texto-capa h1 {
+    color: #1D3557;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+
+.texto-capa p {
+    font-size: 20px;
+    margin-bottom: 25px;
+
+}
+
+
+#capa-noticia img {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+
+.botao-noticia {
+    display: inline-block;
+    background-color: #6D1F2A;
+    color: white;
+    padding: 15px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+
+
+#artigo {
+    background-color: #FAF9F6;
+    padding: 50px;
+}
+
+
+.conteudo-noticia {
+    width: 80%;
+    margin: auto;
+}
+
+
+.conteudo-noticia h2 {
+    color: #1D3557;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+
+.conteudo-noticia p {
+    color: #3E2A26;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+
+.curiosidade {
+    background-color: #F4E7D8;
+    border: 6px solid #6D1F2A;
+    padding: 25px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+
+.curiosidade h3 {
+    color: #6D1F2A;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+
+
+.texto-capa a {
+    display: inline-block;
+    background-color: #6D1F2A;
+    color: white;
+    padding: 15px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    background-color: #6D1F2A;
+    border: 1px solid #6D1F2A;
+}
+
+
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.logo img {
+    width: 45px;
+    height: 45px;
+  
+}
+
+
+.logo h1 {
+    font-family: 'Playfair Display';
+    color: white;
+    font-size: 23px;
+   
+}
+
+
+.logo h1 span {
+    display: block;
+}
+
+
+
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+
+.menu a {
+    font-size: 14px;
+    width: 600;
+    color: #E8D8C3;
+    transition: color 0.3s ease;
+}
+
+
+.menu a:hover {
+    color: white;
+}
+
+
+
+
+
+
+
+
+.rodape {
+    background-color: #6D1F2A;
+    color: white;
+    padding: 60px;
+}
+
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 45px;
+}
+
+
+
+
+.rodape-sobre {
+    width: 300px;
+}
+
+
+.rodape-sobre h2 {
+    font-family: 'Playfair Display';
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+
+.rodape-sobre p {
+    font-size: 14px;
+    color: #E8D8C3;
+}
+
+
+.rodape-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.rodape-links h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+
+.rodape-links a {
+    color: #E8D8C3;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+
+.rodape-links a:hover {
+    color: white;
+}
+
+
+
+
+.rodape hr {
+    border: none;
+    border-top: 1px solid #FFFFFF30;
+    margin-bottom: 25px;
+}
+
+
+
+
+.rodape-desc {
+    font-size: 13px;
+    text-align: center;
+    color: #E8D8C3;
+}
